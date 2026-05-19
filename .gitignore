@@ -19,3 +19,6 @@ __pycache__/
 .vscode/
 *.swp
 *.swo
+
+# Package metadata
+*.egg-info/
