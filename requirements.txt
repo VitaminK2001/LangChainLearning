@@ -1,0 +1,17 @@
+# Jupyter
+jupyter
+
+# LangChain
+langchain
+langchain-openai
+langchain-community
+langchain-core
+langchain-text-splitters
+
+# Utils
+python-dotenv
+pydantic
+
+# RAG dependencies
+chromadb
+pypdf
